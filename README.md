@@ -2,6 +2,8 @@
 
 > **A Pipeline-Native Computing Architecture: from Software-as-Application to Software-as-Pipeline.**
 
+[![DOI](https://zenodo.org/badge/1187253780.svg)](https://doi.org/10.5281/zenodo.19134200)
+
 ---
 
 ## The Paradigm Shift
